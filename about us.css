@@ -1,0 +1,246 @@
+*{
+    padding:0px;
+    margin:0px;
+} 
+.about{
+    background: url('./aboutimage.jpg');
+    width: 100%;
+    height: 60vh;
+    background-position: center;
+    background-size: cover;
+
+}
+.small{
+   display: flex;
+}
+.colom{
+   width: 8px;
+   height: 45px;
+   background-color: yellow;
+   margin-right: 10px;
+}
+.line{
+   width: 25px;
+   height: 3px;
+   background-color: yellow;
+   margin: 13px 5px;
+
+}
+.home{
+   display:flex;
+   color:white;
+}
+.big{
+   padding:150px 200px;
+   font-family: 'Courier New', Courier, monospace;
+}
+
+.about-us{
+    height: 90vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+  }
+  .about-inner{
+    width: 80%;
+    height: 55vh;
+    display: flex;
+    
+  }
+  .about-image img{
+    width: 50%;
+    background-position: center;
+    background-size:cover;
+    
+  }
+  .about-text{
+    width: 50%;
+    font-family: sans-serif;
+    margin-right: 20px;
+  }
+  .about-text button{
+    font-size: 18px;
+    font-family: sans-serif;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border:2px solid yellow;
+    padding:20px 30px;
+    margin-top: 20px;
+    background-color: yellow;
+  }
+  .about-text button:hover{
+    color:white;
+    background-color: darkslategrey;
+    cursor: pointer;
+    transition: 0.5s ease;
+ 
+  }
+  .who{
+    height: 90vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .who-inner{
+    width: 80%;
+    height: 55vh;
+    display: flex;
+    
+  }
+  .who-text{
+    font-family: sans-serif;
+  }
+  .who-text button{
+    font-size: 18px;
+    font-family: sans-serif;
+    border-top-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border:2px solid yellow;
+    padding:20px 30px;
+    margin-top: 20px;
+    background-color: yellow;
+  }
+  .who-text button:hover{
+    color:white;
+    background-color: darkslategrey;
+    cursor: pointer;
+    transition: 0.5s ease;
+ 
+  }
+  .testimonials{
+    background: url('./testimonials.jpg');
+    width: 100%;
+    height: 100vh;
+    text-align:center;
+ 
+ 
+ }
+ .testimonials h1{
+    padding:50px;
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    color:white;
+    
+ 
+ }
+ .wonderfull{
+    width: 80%;
+    height: 30vh;
+    background-color: #393939;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    text-align: start;
+    
+ }
+ .testimonials-inner{
+    display: flex;
+    justify-content: space-around;
+ 
+ 
+ }
+ .italic{
+    margin-left:35px;
+ }
+ .wonder{
+    margin:25px 0px;
+ }
+ .teer i{
+    padding:20px;
+    background-color: yellow;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius:20px;
+    border:2px solid yellow;
+    margin-top:80px;
+ 
+    
+ }
+ .teer{
+    font-size: 30px;
+ 
+    
+ }
+ .teer i:hover{
+    background-color: darkslategray;
+    cursor: pointer;
+    color:white;
+ }
+ .scientist{
+    text-align: start;
+    margin:50px 150px;
+    display: flex;
+ }
+ .manager{
+    margin: 20px 20px;
+ }
+ .border{
+    border:1px dashed gray;
+    margin: 60px 130px;
+    width: 80%;
+ }
+ .chippy{
+    display: flex;
+    justify-content: center;
+ }
+ .chippy img{
+    margin-right: 30px;
+ }
+ .chippy img:hover{
+    cursor: pointer;
+    color:darkslategrey;
+ }
+ footer{
+    width: 100%;
+    height: 70vh;
+    background-color: #393939;
+    display:flex;
+    align-items: center;
+ 
+ }
+ .footer-inner{
+    width: 60%;
+    height: 60vh;
+    margin-left: 100px;
+    display: flex;
+ }
+ .footer-image{
+    width: 50%;
+ }
+ .pages{
+    width: 50%;
+ }
+ .pages p{
+    font-size: 18px;
+    font-family: sans-serif;
+    color:gray;
+    margin:20px 10px;
+    border-bottom:1px dashed gray;
+    padding:10px;
+ 
+ }
+ .made{
+    width: 100%;
+    height: 20vh;
+    background-color: darkslategrey;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+ }
+ .made-inner{
+    display: flex;
+ 
+ 
+ }
+ 
+ .made-inner h3:hover{
+    color:green;
+    cursor:pointer;
+ 
+ 
+ }
+ 
